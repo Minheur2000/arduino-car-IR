@@ -12,6 +12,7 @@ You'll need to build the following circuit :
   * GND goes to the GND pin
   * VCC is the one the box tells you to plug in the 5V
   * DATA is the one you actually get the data (*ironically*) : it goes on the A5 in our case.
+  * With the captor led-looking thing towards you, the box's captor has the pins like this (left to right): data, GND and Vcc
 * Colors aren't respected
 * You should find a way to respect the diagram with your breadboards yourself.
 
