@@ -20,7 +20,7 @@ constexpr unsigned long disableDelayMs = 150;
 
 void setup() {
     Serial.begin(9600);
-    Serial.println("Arduino Uno R3 running...");
+    Serial.println("Arduino Uno Nano v3.0 running...");
     // ir
     IrReceiver.begin(irPin);
     pinMode(ledPin, OUTPUT);
